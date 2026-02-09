@@ -10,14 +10,14 @@ and store rating are also displayed for creativity.
 Each run produces different results.
 
 ## Sample Output
-Enter your name: Jordan  
+Enter your name: michael  
 Enter your budget: 50  
 Enter coupon code: SAVE10
 
 ==============================  
 SUPER JAVA MART  
 ==============================  
-Customer: JORDAN  
+Customer: Michael  
 Visit ID: 5730  
 Receipt Code: JOR-5730  
 Item 1: $14.22  
